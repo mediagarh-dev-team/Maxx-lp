@@ -1,6 +1,6 @@
 // Google Apps Script ka Web App URL yahan paste karein (/exec par khatam hota hai)
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyOhOGfdvmU7J1sWheOnF7oa9r3iiYnnhGn7llZAD4Za_eg0qwFp3nw6Md_llE0D2Sz/exec';
-const THANK_YOU_PAGE = 'thank-you.html';
+const THANK_YOU_PAGE = '/thank-you';
 
 // Enquiry panel + form
 (function () {

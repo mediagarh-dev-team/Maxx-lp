@@ -1020,6 +1020,7 @@ body {
 .safety-card:hover .safety-icon {
     background: url("../images/Award-badge.webp") center / cover no-repeat;
     color: var(--yellow);
+    rotate: -10deg;
     scale: 1.1;
 }
 
