@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/webp" href="./images/favicon.webp">
+    <meta name="robots" content="noindex">
+    <title>Thank You | Maxx World School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- GTM -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MKHGL2JR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+    <!-- GTM -->
+    <style>
+        :root {
+            --blue: #2D3091;
+            --navy: #1B1D5E;
+            --yellow: #FFC52E;
+            --cream: #FEF4E8;
+            --text: #54575C;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "Manrope", sans-serif;
+            color: var(--text);
+            background: var(--cream);
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 28px 16px 0;
+            text-align: center;
+            animation: up 0.6s backwards;
+        }
+
+        header img {
+            width: clamp(150px, 16vw, 230px);
+            height: auto;
+        }
+
+        main {
+            flex: 1;
+            display: grid;
+            place-items: center;
+            padding: 32px 16px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 560px;
+            padding: clamp(28px, 5vw, 46px) clamp(20px, 5vw, 44px);
+            border-radius: 28px;
+            background: #fff;
+            text-align: center;
+            box-shadow: 0 18px 50px rgba(27, 29, 94, 0.14);
+            animation: up 0.7s 0.15s backwards;
+        }
+
+        .tick {
+            width: 86px;
+            height: 86px;
+            margin-bottom: 18px;
+            animation: pop 0.6s 0.4s backwards;
+        }
+
+        .tick circle {
+            fill: var(--yellow);
+        }
+
+        .tick path {
+            fill: none;
+            stroke: var(--navy);
+            stroke-width: 6;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-dasharray: 1;
+            animation: draw 0.6s 0.9s ease-out backwards;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: clamp(28px, 5vw, 40px);
+            font-weight: 800;
+        }
+
+        h1 span {
+            color: var(--blue);
+            border-bottom: 4px solid var(--yellow);
+        }
+
+        .lead {
+            margin: 14px auto 0;
+            max-width: 420px;
+            line-height: 1.7;
+        }
+
+        dl {
+            margin-top: 26px;
+            text-align: left;
+            border: 2px solid #e3e6f5;
+            border-radius: 18px;
+        }
+
+        dl div {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            padding: 14px 18px;
+        }
+
+        dl div+div {
+            border-top: 1px solid #e3e6f5;
+        }
+
+        dt {
+            font-weight: 600;
+        }
+
+        dd {
+            color: var(--navy);
+            font-weight: 800;
+            overflow-wrap: anywhere;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 13px 26px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: translate 0.25s, box-shadow 0.25s;
+        }
+
+        .btn:hover {
+            translate: 0 -3px;
+            box-shadow: 0 10px 20px rgba(45, 48, 145, 0.22);
+        }
+
+        .btn-blue {
+            background: var(--blue);
+            color: #fff;
+        }
+
+        .btn-yellow {
+            background: var(--yellow);
+            color: var(--navy);
+        }
+
+        .art {
+            display: block;
+            width: 100%;
+            height: clamp(110px, 17vw, 300px);
+            object-fit: cover;
+            object-position: bottom;
+        }
+
+        footer {
+            padding: 16px;
+            background: var(--blue);
+            text-align: center;
+        }
+
+        .credit {
+            display: inline-block;
+            padding: 0 24px;
+            color: var(--yellow);
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @keyframes up {
+            from {
+                opacity: 0;
+                translate: 0 30px;
+            }
+        }
+
+        @keyframes pop {
+            from {
+                opacity: 0;
+                scale: 0.4;
+            }
+        }
+
+        @keyframes draw {
+            from {
+                stroke-dashoffset: 1;
+                opacity: 0;
+            }
+
+            1% {
+                opacity: 1;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="/"><img src="./images/logo.webp" alt="Maxx Group of Schools"></a>
+    </header>
+
+    <main>
+        <div class="card">
+            <svg class="tick" viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="40" />
+                <path d="M23 41l12 12 23-25" pathLength="1" />
+            </svg>
+            <h1>Thank <span>You!</span></h1>
+            <p class="lead">Your enquiry has been submitted. Our admissions team will contact you soon.</p>
+
+            <dl id="leadDetails" hidden>
+                <div>
+                    <dt>Name</dt>
+                    <dd id="leadName"></dd>
+                </div>
+                <div>
+                    <dt>Email</dt>
+                    <dd id="leadEmail"></dd>
+                </div>
+                <div>
+                    <dt>Mobile Number</dt>
+                    <dd id="leadMobile"></dd>
+                </div>
+            </dl>
+        </div>
+    </main>
+
+    <footer>
+        <!-- href me Mediagarh ki website daalein -->
+        <a href="#" class="credit">Design &amp; Developed by Mediagarh</a>
+    </footer>
+
+    <script>
+        (function () {
+            let lead = null;
+            try { lead = JSON.parse(sessionStorage.getItem('maxxLead')); } catch (e) { }
+            if (!lead) return;
+
+            document.getElementById('leadName').textContent = lead.name;
+            document.getElementById('leadEmail').textContent = lead.email;
+            document.getElementById('leadMobile').textContent = '+91 ' + lead.mobile;
+            document.getElementById('leadDetails').hidden = false;
+
+            // conversion sirf ek baar (refresh par dobara nahi)
+            if (!lead.tracked) {
+                window.dataLayer.push({ event: 'lead_submit' });
+                lead.tracked = true;
+                sessionStorage.setItem('maxxLead', JSON.stringify(lead));
+            }
+        })();
+    </script>
+</body>
+
+</html>
