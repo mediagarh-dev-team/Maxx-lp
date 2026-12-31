@@ -824,7 +824,7 @@ body {
 
 .safety-corner {
     top: -5vw;
-    left: -4vw;
+    left: -6vw;
     width: clamp(110px, 13vw, 250px);
     transform-origin: top left;
     animation: breathe 5s ease-in-out infinite;
